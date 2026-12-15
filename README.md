@@ -6,6 +6,8 @@
 maybe your life) using the diversity of colors observed across the birds
 of the world. Now made with 100% real birds.
 
+Want to contribute by adding a palette for your favorite bird? Click [here](https://bentonelli.github.io/birdcolors-contribute/index.html)!
+
 Cite us: Tonelli, B.A., Youngflesh, C. (2026) birdcolors: Create Palettes from the Colors of the World's Birds. R package version 1.0.1
 
 ## Install
